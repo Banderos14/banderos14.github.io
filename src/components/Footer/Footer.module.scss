@@ -128,6 +128,25 @@
 .legal {
   grid-column: 1 / -1;
   max-width: 68ch;
+  scroll-margin-block-start: 5rem;
+
+  &:not([hidden]) {
+    display: grid;
+    grid-template-rows: 1fr;
+    animation: legal-reveal 260ms var(--ease-out) both;
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+}
+
+.legalClip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.legalContent {
   padding-block-start: var(--space-md);
   border-top: var(--rule) solid var(--color-ink);
   overflow-wrap: anywhere;
@@ -135,4 +154,9 @@
   h2 { @include label; }
   p { margin-block-start: var(--space-sm); }
   a { text-decoration: underline; }
+}
+
+@keyframes legal-reveal {
+  from { grid-template-rows: 0fr; opacity: 0; }
+  to { grid-template-rows: 1fr; opacity: 1; }
 }
