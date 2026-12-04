@@ -49,11 +49,11 @@ export const en = {
         id: 'product',
         title: 'Product work',
         meta: ['Real users', 'Operations', 'After launch'],
-        body: 'I built and maintain the commercial ticketing platform for Tête-à-Tête Theatre in Nice. More than 100 people have bought tickets through the live platform. Stripe confirms payment; theatre staff scan the QR code and record admission separately.',
+        body: 'To gain experience on real projects, I started building and maintaining commercial web products, from customer interfaces to admin dashboards for teams.\n\nOne example is the commercial ticketing platform I built for Tête-à-Tête Theatre in Nice. The team uses the dashboard to manage bookings, scan QR tickets and track attendance.',
         side: { label: 'Live product', title: 'Tête-à-Tête', note: 'Maintained after launch' },
         art: 'product',
-        alt: 'Customer ticket in the Tête-à-Tête account: QR code, date, time and venue',
-        caption: 'Customer ticket',
+        alt: 'Homepage of the Tête-à-Tête Theatre website in Nice',
+        caption: 'Theatre homepage',
         captionTitle: 'Tête-à-Tête',
       },
       {
@@ -84,7 +84,7 @@ export const en = {
     } as Record<string, { title: string; detail: string }>,
   },
   work: {
-    title: ['Selected', 'work.'],
+    title: ['My', 'work.'],
     live: 'Live site',
     source: 'Source',
     stack: 'Stack',
@@ -130,6 +130,14 @@ export const en = {
   },
   marquee: ['Selected work', 'Frontend engineering', 'Web products', 'React', 'TypeScript'],
   footer: {
+    legal: {
+      title: "Legal notice",
+      purpose: "Personal developer portfolio. The site does not offer orders, payments or services for sale.",
+      publisher: "Publisher",
+      host: "Hosting",
+      privacy: "The site has no contact form. If you email me, I use your address and message to reply and follow up on our conversation. GitHub Pages logs visitor IP addresses for security purposes.",
+      hostInfo: "About GitHub Pages",
+    },
     blurb: 'Frontend Engineer based in Nice, France.',
     site: 'Site',
     elsewhere: 'Elsewhere',

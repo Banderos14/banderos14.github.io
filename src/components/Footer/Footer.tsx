@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useLocale } from '@/i18n';
 import { EMAIL, socials } from '@/data/links';
 import Marquee from '@/components/Marquee/Marquee';
@@ -7,6 +8,7 @@ const SITE = ['about', 'systems', 'work', 'contact'] as const;
 
 export default function Footer() {
   const { t } = useLocale();
+  const [legalOpen, setLegalOpen] = useState(false);
   const year = new Date().getFullYear();
 
   return (
@@ -54,10 +56,22 @@ export default function Footer() {
           <p>
             <strong>© {year} Anton Shyshenko</strong>
           </p>
+          <button type="button" className={s.legalToggle} aria-expanded={legalOpen}
+            aria-controls="mentions-legales" onClick={() => setLegalOpen((open) => !open)}>
+            {t.footer.legal.title}
+          </button>
           <a href="#top" className={s.top}>
             {t.footer.top} <span aria-hidden="true">↑</span>
           </a>
         </div>
+        <section id="mentions-legales" className={s.legal} hidden={!legalOpen}
+          aria-labelledby="mentions-legales-title">
+          <h2 id="mentions-legales-title">{t.footer.legal.title}</h2>
+          <p>{t.footer.legal.purpose}</p>
+          <p><strong>{t.footer.legal.publisher}:</strong> Anton Shyshenko · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+          <p><strong>{t.footer.legal.host}:</strong> GitHub Pages (GitHub, Inc.), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
+          <p>{t.footer.legal.privacy}{' '}<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">{t.footer.legal.hostInfo}</a></p>
+        </section>
       </div>
     </footer>
   );

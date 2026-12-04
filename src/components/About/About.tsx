@@ -82,31 +82,36 @@ export default function About() {
           className={`${s.slab} ${s[TONES[i % TONES.length]]}${active === i ? ` ${s.active}` : ''}`}
         >
           <div className={`${s.art} ${s[`art_${b.art}`]}`}>
-            {/* Print layer: grayscale multiplied into the slab colour, shadows lifted to navy */}
-            <img
-              className={s.print}
-              src={aboutVisuals[b.art as keyof typeof aboutVisuals].src}
-              alt={b.alt}
-              width={aboutVisuals[b.art as keyof typeof aboutVisuals].width}
-              height={aboutVisuals[b.art as keyof typeof aboutVisuals].height}
-              loading="lazy"
-              decoding="async"
-              style={{ objectPosition: aboutVisuals[b.art as keyof typeof aboutVisuals].focus }}
-            />
-            <span className={s.shade} aria-hidden="true" />
-            {/* Clean original, faded in on hover (or while centred, on touch) */}
-            <img
-              className={s.photo}
-              src={aboutVisuals[b.art as keyof typeof aboutVisuals].src}
-              alt=""
-              aria-hidden="true"
-              width={aboutVisuals[b.art as keyof typeof aboutVisuals].width}
-              height={aboutVisuals[b.art as keyof typeof aboutVisuals].height}
-              loading="lazy"
-              decoding="async"
-              style={{ objectPosition: aboutVisuals[b.art as keyof typeof aboutVisuals].focus }}
-            />
-            <span className={s.dots} aria-hidden="true" />
+            <div className={s.media}>
+              <div className={s.picture}>
+                {/* Print layer: grayscale multiplied into the slab colour, shadows lifted to navy */}
+                <img
+                  className={s.print}
+                  src={aboutVisuals[b.art as keyof typeof aboutVisuals].src}
+                  alt={b.alt}
+                  width={aboutVisuals[b.art as keyof typeof aboutVisuals].width}
+                  height={aboutVisuals[b.art as keyof typeof aboutVisuals].height}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ objectPosition: aboutVisuals[b.art as keyof typeof aboutVisuals].focus }}
+                />
+                <span className={s.shade} aria-hidden="true" />
+                {/* Clean original, faded in on hover (or while centred, on touch) */}
+                <img
+                  className={s.photo}
+                  src={aboutVisuals[b.art as keyof typeof aboutVisuals].src}
+                  alt=""
+                  aria-hidden="true"
+                  width={aboutVisuals[b.art as keyof typeof aboutVisuals].width}
+                  height={aboutVisuals[b.art as keyof typeof aboutVisuals].height}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ objectPosition: aboutVisuals[b.art as keyof typeof aboutVisuals].focus }}
+                />
+                {b.art !== 'product' && <span className={s.dots} aria-hidden="true" />}
+              </div>
+              {b.art === 'product' && <span className={s.dots} aria-hidden="true" />}
+            </div>
             {b.caption && (
               <span className={s.caption} aria-hidden="true">
                 <span>{b.caption}</span>

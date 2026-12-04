@@ -95,6 +95,12 @@
     aspect-ratio: 4 / 5;
   }
 
+  .media,
+  .picture {
+    position: absolute;
+    inset: 0;
+  }
+
   img {
     position: absolute;
     inset: 0;
@@ -130,7 +136,7 @@
 
   // Same behaviour on all three panels: more of the clean original on hover.
   @media (hover: hover) {
-    .slab:hover & {
+    .slab:hover &:not(.art_product) {
       @include clean-state;
     }
   }
@@ -142,12 +148,51 @@
   }
 }
 
-// Product (light ticket card): regular multiply print, half the clean image
-// always visible so the ticket reads at rest; hover shows the original.
+// Keep the existing frame, but fit the homepage above (not under) the caption.
 .art_product {
-  --clean: 0.55;
+  --clean: 0.92;
   --clean-hover: 1;
   --dot-opacity: 0.08;
+
+  display: grid;
+  grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+  background: #080808;
+
+  .media {
+    position: relative;
+    grid-area: 1 / 1;
+    min-width: 0;
+    min-height: 0;
+    container-type: size;
+  }
+
+  .picture {
+    // Match the screenshot's ratio inside the available space.
+    inset: 50% auto auto 50%;
+    width: min(100cqw, 128cqh);
+    aspect-ratio: 32 / 25;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+  }
+
+  img {
+    object-fit: contain;
+  }
+
+  @media (hover: hover) {
+    .media:has(.picture:hover) {
+      @include clean-state;
+    }
+  }
+
+  .dots {
+    pointer-events: none;
+  }
+
+  .caption {
+    position: static;
+    grid-area: 2 / 1;
+  }
 }
 
 // Dark editor screenshot: 'screen' prints its light marks in the slab colour

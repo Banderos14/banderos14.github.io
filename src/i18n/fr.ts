@@ -50,11 +50,11 @@ export const fr: Translations = {
         id: 'product',
         title: 'Produit',
         meta: ['Vrais utilisateurs', 'Opérations', 'Après le lancement'],
-        body: 'J’ai développé la billetterie en ligne du Théâtre Tête-à-Tête à Nice et j’en assure la maintenance. Plus de 100 personnes y ont déjà acheté leurs billets. Stripe confirme le paiement ; à l’entrée, l’équipe du théâtre scanne le QR code et valide le passage séparément.',
+        body: 'Pour acquérir de l’expérience sur des projets concrets, j’ai commencé à développer et à maintenir des produits web commerciaux, des interfaces destinées aux clients aux tableaux de bord d’administration pour les équipes.\n\nPour le Théâtre Tête-à-Tête à Nice, j’ai créé une plateforme commerciale de billetterie. Depuis son tableau de bord, l’équipe gère les réservations, scanne les billets avec QR code et suit les entrées.',
         side: { label: 'Produit en ligne', title: 'Tête-à-Tête', note: 'Maintenu après le lancement' },
         art: 'product',
-        alt: 'Billet client dans l\'espace Tête-à-Tête : QR code, date, heure et lieu',
-        caption: 'Billet client',
+        alt: 'Page d’accueil du site du Théâtre Tête-à-Tête à Nice',
+        caption: 'Accueil du théâtre',
         captionTitle: 'Tête-à-Tête',
       },
       {
@@ -85,7 +85,7 @@ export const fr: Translations = {
     },
   },
   work: {
-    title: ['Projets', 'choisis.'],
+    title: ['Mes', 'projets.'],
     live: 'Voir le site',
     source: 'Code',
     stack: 'Stack',
@@ -131,6 +131,14 @@ export const fr: Translations = {
   },
   marquee: ['Projets choisis', 'Ingénierie frontend', 'Produits web', 'React', 'TypeScript'],
   footer: {
+    legal: {
+      title: "Mentions légales",
+      purpose: "Portfolio personnel de développeur. Le site ne propose ni commande, ni paiement, ni prestation à la vente.",
+      publisher: "Éditeur",
+      host: "Hébergement",
+      privacy: "Le site ne comporte pas de formulaire. Si vous me contactez par e-mail, j’utilise votre message et votre adresse pour vous répondre et suivre notre échange. GitHub Pages journalise les adresses IP des visiteurs à des fins de sécurité.",
+      hostInfo: "Informations sur GitHub Pages",
+    },
     blurb: 'Ingénieur frontend basé à Nice, France.',
     site: 'Site',
     elsewhere: 'Ailleurs',
