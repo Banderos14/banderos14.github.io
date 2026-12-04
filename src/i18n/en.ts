@@ -49,7 +49,7 @@ export const en = {
         id: 'product',
         title: 'Product work',
         meta: ['Real users', 'Operations', 'After launch'],
-        body: 'Tête-à-Tête changed how I think about frontend work. With real visitors booking and paying on it, I started looking past individual screens: what a person is trying to do, where a flow gets confusing, what they will look for next, and what the theatre staff need on the other side.\n\nI still maintain it, so those decisions keep changing with real use.',
+        body: 'I built and maintain the commercial ticketing platform for Tête-à-Tête Theatre in Nice. More than 100 people have bought tickets through the live platform. Stripe confirms payment; theatre staff scan the QR code and record admission separately.',
         side: { label: 'Live product', title: 'Tête-à-Tête', note: 'Maintained after launch' },
         art: 'product',
         alt: 'Customer ticket in the Tête-à-Tête account: QR code, date, time and venue',

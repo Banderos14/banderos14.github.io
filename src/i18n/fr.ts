@@ -50,7 +50,7 @@ export const fr: Translations = {
         id: 'product',
         title: 'Produit',
         meta: ['Vrais utilisateurs', 'Opérations', 'Après le lancement'],
-        body: 'Tête-à-Tête a changé ma façon de voir le frontend. Avec de vrais visiteurs qui réservent et paient, j\'ai commencé à regarder au-delà des écrans : ce que la personne veut faire, où un parcours devient confus, ce qu\'elle cherchera ensuite, et ce dont l\'équipe du théâtre a besoin de l\'autre côté.\n\nJe le maintiens toujours, donc ces choix évoluent avec l\'usage réel.',
+        body: 'J’ai développé la billetterie en ligne du Théâtre Tête-à-Tête à Nice et j’en assure la maintenance. Plus de 100 personnes y ont déjà acheté leurs billets. Stripe confirme le paiement ; à l’entrée, l’équipe du théâtre scanne le QR code et valide le passage séparément.',
         side: { label: 'Produit en ligne', title: 'Tête-à-Tête', note: 'Maintenu après le lancement' },
         art: 'product',
         alt: 'Billet client dans l\'espace Tête-à-Tête : QR code, date, heure et lieu',

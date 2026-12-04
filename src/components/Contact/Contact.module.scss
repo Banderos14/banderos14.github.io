@@ -45,7 +45,8 @@
   text-decoration: underline;
   text-decoration-color: var(--color-accent-2);
   text-decoration-thickness: 3px;
-  text-underline-offset: 0.2em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.28em;
   transition:
     color var(--dur-micro),
     text-underline-offset var(--dur-short) var(--ease-out),
